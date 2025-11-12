@@ -1,0 +1,142 @@
+[
+  {
+    "name": "HTML",
+    "category": "Frontend",
+    "difficulty": "Beginner",
+    "learning_resources": ["MDN Web Docs", "W3Schools", "freeCodeCamp"],
+    "time_to_learn_weeks": 2
+  },
+  {
+    "name": "CSS",
+    "category": "Frontend",
+    "difficulty": "Beginner",
+    "learning_resources": ["CSS Tricks", "MDN", "Flexbox Froggy"],
+    "time_to_learn_weeks": 3
+  },
+  {
+    "name": "JavaScript",
+    "category": "Programming",
+    "difficulty": "Intermediate",
+    "learning_resources": ["JavaScript.info", "Eloquent JavaScript", "MDN"],
+    "time_to_learn_weeks": 8
+  },
+  {
+    "name": "React",
+    "category": "Frontend",
+    "difficulty": "Intermediate",
+    "learning_resources": ["React Official Docs", "React Tutorial", "Scrimba"],
+    "time_to_learn_weeks": 6
+  },
+  {
+    "name": "Python",
+    "category": "Programming",
+    "difficulty": "Beginner",
+    "learning_resources": ["Python.org", "Automate the Boring Stuff", "Real Python"],
+    "time_to_learn_weeks": 6
+  },
+  {
+    "name": "FastAPI",
+    "category": "Backend",
+    "difficulty": "Intermediate",
+    "learning_resources": ["FastAPI Docs", "TestDriven.io", "YouTube Tutorials"],
+    "time_to_learn_weeks": 4
+  },
+  {
+    "name": "SQL",
+    "category": "Database",
+    "difficulty": "Beginner",
+    "learning_resources": ["SQLZoo", "Mode Analytics", "W3Schools"],
+    "time_to_learn_weeks": 4
+  },
+  {
+    "name": "Git",
+    "category": "Tools",
+    "difficulty": "Beginner",
+    "learning_resources": ["Git Documentation", "GitHub Learning Lab", "Atlassian Git Tutorial"],
+    "time_to_learn_weeks": 2
+  },
+  {
+    "name": "Docker",
+    "category": "DevOps",
+    "difficulty": "Intermediate",
+    "learning_resources": ["Docker Docs", "Docker Mastery Course", "Play with Docker"],
+    "time_to_learn_weeks": 4
+  },
+  {
+    "name": "TypeScript",
+    "category": "Programming",
+    "difficulty": "Intermediate",
+    "learning_resources": ["TypeScript Handbook", "TypeScript Deep Dive", "Execute Program"],
+    "time_to_learn_weeks": 4
+  },
+  {
+    "name": "Node.js",
+    "category": "Backend",
+    "difficulty": "Intermediate",
+    "learning_resources": ["Node.js Docs", "NodeSchool", "The Net Ninja"],
+    "time_to_learn_weeks": 5
+  },
+  {
+    "name": "MongoDB",
+    "category": "Database",
+    "difficulty": "Intermediate",
+    "learning_resources": ["MongoDB University", "MongoDB Docs", "Web Dev Simplified"],
+    "time_to_learn_weeks": 4
+  },
+  {
+    "name": "Machine Learning",
+    "category": "AI/ML",
+    "difficulty": "Advanced",
+    "learning_resources": ["Coursera ML", "Fast.ai", "Kaggle Learn"],
+    "time_to_learn_weeks": 12
+  },
+  {
+    "name": "TensorFlow",
+    "category": "AI/ML",
+    "difficulty": "Advanced",
+    "learning_resources": ["TensorFlow Docs", "DeepLearning.AI", "TensorFlow Tutorials"],
+    "time_to_learn_weeks": 8
+  },
+  {
+    "name": "Kubernetes",
+    "category": "DevOps",
+    "difficulty": "Advanced",
+    "learning_resources": ["Kubernetes Docs", "KodeKloud", "Kubernetes the Hard Way"],
+    "time_to_learn_weeks": 8
+  },
+  {
+    "name": "AWS",
+    "category": "Cloud",
+    "difficulty": "Intermediate",
+    "learning_resources": ["AWS Training", "A Cloud Guru", "AWS Documentation"],
+    "time_to_learn_weeks": 6
+  },
+  {
+    "name": "Figma",
+    "category": "Design",
+    "difficulty": "Beginner",
+    "learning_resources": ["Figma Learn", "YouTube Tutorials", "Figma Community"],
+    "time_to_learn_weeks": 3
+  },
+  {
+    "name": "REST API",
+    "category": "Backend",
+    "difficulty": "Intermediate",
+    "learning_resources": ["RESTful API Tutorial", "Postman Learning", "MDN HTTP"],
+    "time_to_learn_weeks": 3
+  },
+  {
+    "name": "Tailwind CSS",
+    "category": "Frontend",
+    "difficulty": "Beginner",
+    "learning_resources": ["Tailwind Docs", "Tailwind Labs YouTube", "Scrimba Tailwind"],
+    "time_to_learn_weeks": 2
+  },
+  {
+    "name": "Redux",
+    "category": "Frontend",
+    "difficulty": "Intermediate",
+    "learning_resources": ["Redux Docs", "Redux Toolkit", "Dave Ceddia Blog"],
+    "time_to_learn_weeks": 4
+  }
+]

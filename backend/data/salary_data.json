@@ -1,0 +1,226 @@
+[
+  {
+    "role": "Frontend Developer",
+    "level": "Junior",
+    "years_experience": 0,
+    "avg_salary": 12000000,
+    "growth_rate": 0.15
+  },
+  {
+    "role": "Frontend Developer",
+    "level": "Junior",
+    "years_experience": 1,
+    "avg_salary": 15000000,
+    "growth_rate": 0.15
+  },
+  {
+    "role": "Frontend Developer",
+    "level": "Mid",
+    "years_experience": 2,
+    "avg_salary": 20000000,
+    "growth_rate": 0.12
+  },
+  {
+    "role": "Frontend Developer",
+    "level": "Mid",
+    "years_experience": 3,
+    "avg_salary": 25000000,
+    "growth_rate": 0.12
+  },
+  {
+    "role": "Frontend Developer",
+    "level": "Senior",
+    "years_experience": 5,
+    "avg_salary": 35000000,
+    "growth_rate": 0.10
+  },
+  {
+    "role": "Backend Developer",
+    "level": "Junior",
+    "years_experience": 0,
+    "avg_salary": 13000000,
+    "growth_rate": 0.15
+  },
+  {
+    "role": "Backend Developer",
+    "level": "Junior",
+    "years_experience": 1,
+    "avg_salary": 16000000,
+    "growth_rate": 0.15
+  },
+  {
+    "role": "Backend Developer",
+    "level": "Mid",
+    "years_experience": 2,
+    "avg_salary": 22000000,
+    "growth_rate": 0.12
+  },
+  {
+    "role": "Backend Developer",
+    "level": "Mid",
+    "years_experience": 3,
+    "avg_salary": 27000000,
+    "growth_rate": 0.12
+  },
+  {
+    "role": "Backend Developer",
+    "level": "Senior",
+    "years_experience": 5,
+    "avg_salary": 40000000,
+    "growth_rate": 0.10
+  },
+  {
+    "role": "Full Stack Developer",
+    "level": "Junior",
+    "years_experience": 1,
+    "avg_salary": 18000000,
+    "growth_rate": 0.15
+  },
+  {
+    "role": "Full Stack Developer",
+    "level": "Mid",
+    "years_experience": 2,
+    "avg_salary": 24000000,
+    "growth_rate": 0.13
+  },
+  {
+    "role": "Full Stack Developer",
+    "level": "Mid",
+    "years_experience": 3,
+    "avg_salary": 30000000,
+    "growth_rate": 0.13
+  },
+  {
+    "role": "Full Stack Developer",
+    "level": "Senior",
+    "years_experience": 5,
+    "avg_salary": 45000000,
+    "growth_rate": 0.10
+  },
+  {
+    "role": "Data Analyst",
+    "level": "Junior",
+    "years_experience": 0,
+    "avg_salary": 11000000,
+    "growth_rate": 0.14
+  },
+  {
+    "role": "Data Analyst",
+    "level": "Junior",
+    "years_experience": 1,
+    "avg_salary": 14000000,
+    "growth_rate": 0.14
+  },
+  {
+    "role": "Data Analyst",
+    "level": "Mid",
+    "years_experience": 2,
+    "avg_salary": 19000000,
+    "growth_rate": 0.12
+  },
+  {
+    "role": "Data Analyst",
+    "level": "Senior",
+    "years_experience": 5,
+    "avg_salary": 32000000,
+    "growth_rate": 0.10
+  },
+  {
+    "role": "Mobile Developer",
+    "level": "Junior",
+    "years_experience": 0,
+    "avg_salary": 12000000,
+    "growth_rate": 0.15
+  },
+  {
+    "role": "Mobile Developer",
+    "level": "Junior",
+    "years_experience": 1,
+    "avg_salary": 16000000,
+    "growth_rate": 0.15
+  },
+  {
+    "role": "Mobile Developer",
+    "level": "Mid",
+    "years_experience": 2,
+    "avg_salary": 22000000,
+    "growth_rate": 0.12
+  },
+  {
+    "role": "Mobile Developer",
+    "level": "Senior",
+    "years_experience": 5,
+    "avg_salary": 38000000,
+    "growth_rate": 0.10
+  },
+  {
+    "role": "DevOps Engineer",
+    "level": "Mid",
+    "years_experience": 2,
+    "avg_salary": 25000000,
+    "growth_rate": 0.13
+  },
+  {
+    "role": "DevOps Engineer",
+    "level": "Mid",
+    "years_experience": 3,
+    "avg_salary": 30000000,
+    "growth_rate": 0.13
+  },
+  {
+    "role": "DevOps Engineer",
+    "level": "Senior",
+    "years_experience": 5,
+    "avg_salary": 45000000,
+    "growth_rate": 0.11
+  },
+  {
+    "role": "UI/UX Designer",
+    "level": "Junior",
+    "years_experience": 0,
+    "avg_salary": 10000000,
+    "growth_rate": 0.13
+  },
+  {
+    "role": "UI/UX Designer",
+    "level": "Junior",
+    "years_experience": 1,
+    "avg_salary": 13000000,
+    "growth_rate": 0.13
+  },
+  {
+    "role": "UI/UX Designer",
+    "level": "Mid",
+    "years_experience": 2,
+    "avg_salary": 18000000,
+    "growth_rate": 0.12
+  },
+  {
+    "role": "UI/UX Designer",
+    "level": "Senior",
+    "years_experience": 5,
+    "avg_salary": 30000000,
+    "growth_rate": 0.10
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "level": "Mid",
+    "years_experience": 2,
+    "avg_salary": 28000000,
+    "growth_rate": 0.16
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "level": "Mid",
+    "years_experience": 3,
+    "avg_salary": 35000000,
+    "growth_rate": 0.16
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "level": "Senior",
+    "years_experience": 5,
+    "avg_salary": 50000000,
+    "growth_rate": 0.12
+  }
+]

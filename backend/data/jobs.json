@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "Tech Corp",
+    "level": "Junior",
+    "required_skills": ["HTML", "CSS", "JavaScript", "React", "Git"],
+    "preferred_skills": ["TypeScript", "Tailwind CSS", "Redux"],
+    "salary_range": {"min": 10000000, "max": 18000000},
+    "description": "Phát triển giao diện web với React và các công nghệ frontend hiện đại",
+    "experience_years": 1
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company": "Software Solutions",
+    "level": "Junior",
+    "required_skills": ["Python", "FastAPI", "SQL", "Git", "REST API"],
+    "preferred_skills": ["Docker", "PostgreSQL", "Redis"],
+    "salary_range": {"min": 12000000, "max": 20000000},
+    "description": "Xây dựng API và xử lý logic backend với Python",
+    "experience_years": 1
+  },
+  {
+    "id": 3,
+    "title": "Full Stack Developer",
+    "company": "Digital Agency",
+    "level": "Mid",
+    "required_skills": ["JavaScript", "React", "Node.js", "MongoDB", "Git"],
+    "preferred_skills": ["TypeScript", "Next.js", "AWS"],
+    "salary_range": {"min": 18000000, "max": 30000000},
+    "description": "Phát triển ứng dụng web full stack với MERN stack",
+    "experience_years": 2
+  },
+  {
+    "id": 4,
+    "title": "Data Analyst",
+    "company": "Analytics Co",
+    "level": "Junior",
+    "required_skills": ["Python", "SQL", "Excel", "Data Visualization", "Statistics"],
+    "preferred_skills": ["Tableau", "Power BI", "Machine Learning"],
+    "salary_range": {"min": 11000000, "max": 19000000},
+    "description": "Phân tích dữ liệu và tạo báo cáo insights cho doanh nghiệp",
+    "experience_years": 1
+  },
+  {
+    "id": 5,
+    "title": "Mobile Developer",
+    "company": "App Studio",
+    "level": "Junior",
+    "required_skills": ["Java", "Kotlin", "Android", "Git", "REST API"],
+    "preferred_skills": ["Flutter", "React Native", "Firebase"],
+    "salary_range": {"min": 12000000, "max": 20000000},
+    "description": "Phát triển ứng dụng di động cho Android",
+    "experience_years": 1
+  },
+  {
+    "id": 6,
+    "title": "DevOps Engineer",
+    "company": "Cloud Systems",
+    "level": "Mid",
+    "required_skills": ["Linux", "Docker", "Kubernetes", "CI/CD", "Git"],
+    "preferred_skills": ["AWS", "Terraform", "Jenkins"],
+    "salary_range": {"min": 20000000, "max": 35000000},
+    "description": "Quản lý infrastructure và automation cho deployment",
+    "experience_years": 2
+  },
+  {
+    "id": 7,
+    "title": "UI/UX Designer",
+    "company": "Design Studio",
+    "level": "Junior",
+    "required_skills": ["Figma", "Adobe XD", "Photoshop", "User Research", "Wireframing"],
+    "preferred_skills": ["Illustrator", "Prototyping", "HTML/CSS"],
+    "salary_range": {"min": 9000000, "max": 16000000},
+    "description": "Thiết kế giao diện và trải nghiệm người dùng cho sản phẩm digital",
+    "experience_years": 1
+  },
+  {
+    "id": 8,
+    "title": "Machine Learning Engineer",
+    "company": "AI Labs",
+    "level": "Mid",
+    "required_skills": ["Python", "Machine Learning", "TensorFlow", "PyTorch", "Statistics"],
+    "preferred_skills": ["Deep Learning", "NLP", "Computer Vision"],
+    "salary_range": {"min": 22000000, "max": 40000000},
+    "description": "Xây dựng và triển khai các mô hình machine learning",
+    "experience_years": 2
+  },
+  {
+    "id": 9,
+    "title": "QA Engineer",
+    "company": "Quality Assurance Inc",
+    "level": "Junior",
+    "required_skills": ["Testing", "Selenium", "Git", "Bug Tracking", "SQL"],
+    "preferred_skills": ["Automation Testing", "Python", "CI/CD"],
+    "salary_range": {"min": 10000000, "max": 17000000},
+    "description": "Kiểm thử chất lượng phần mềm và automation testing",
+    "experience_years": 1
+  },
+  {
+    "id": 10,
+    "title": "Business Analyst",
+    "company": "Consulting Group",
+    "level": "Junior",
+    "required_skills": ["Business Analysis", "SQL", "Excel", "Communication", "Documentation"],
+    "preferred_skills": ["Agile", "JIRA", "Power BI"],
+    "salary_range": {"min": 11000000, "max": 18000000},
+    "description": "Phân tích yêu cầu nghiệp vụ và làm cầu nối giữa business và technical team",
+    "experience_years": 1
+  }
+]
